@@ -8,22 +8,22 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>__BASE_URL__/src/assets/images/rana_saqib_rajput.jpg</image:loc>
+      <image:loc>__BASE_URL__/rana_saqib_rajput.jpg</image:loc>
       <image:title>Rana Saqib Rajput</image:title>
       <image:caption>Rana Saqib Rajput (Rana Saqib) – Official Rank #1 on PK Handsome Ranking</image:caption>
     </image:image>
     <image:image>
-      <image:loc>__BASE_URL__/src/assets/images/rana_mehmood.jpg</image:loc>
+      <image:loc>__BASE_URL__/rana_mehmood.jpg</image:loc>
       <image:title>Rana mehmood</image:title>
       <image:caption>Rana mehmood (Rana Mahmood) – Official Rank #99 on PK Handsome Ranking</image:caption>
     </image:image>
     <image:image>
-      <image:loc>__BASE_URL__/src/assets/images/app_icon.jpg</image:loc>
+      <image:loc>__BASE_URL__/app_icon.jpg</image:loc>
       <image:title>PK Handsome Ranking App Icon</image:title>
       <image:caption>Official PK Handsome Ranking crest app icon</image:caption>
     </image:image>
     <image:image>
-      <image:loc>__BASE_URL__/src/assets/images/pk_ranking_og_banner_1798787703231.jpg</image:loc>
+      <image:loc>__BASE_URL__/pk_ranking_og_banner_1798787703231.jpg</image:loc>
       <image:title>PK Handsome Ranking – Pakistan's Most Handsome Men</image:title>
       <image:caption>Luxury dark obsidian and gold stage banner for PK Handsome Ranking</image:caption>
     </image:image>

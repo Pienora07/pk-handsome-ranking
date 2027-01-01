@@ -2,13 +2,13 @@
   "name": "PK Handsome Ranking – Rana Saqib Rajput & Rana mehmood",
   "short_name": "PK Handsome",
   "description": "Official PK Handsome Ranking featuring #1 Rana Saqib Rajput, #99 Rana mehmood, and Pakistan's most handsome actors, singers, models & cricketers.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#09090B",
   "theme_color": "#09090B",
   "icons": [
     {
-      "src": "/src/assets/images/app_icon.jpg",
+      "src": "./app_icon.jpg",
       "sizes": "800x800",
       "type": "image/jpeg",
       "purpose": "any"
